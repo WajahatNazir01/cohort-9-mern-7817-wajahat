@@ -1,11 +1,6 @@
-<<<<<<< HEAD
 # cohort-9-mern-7817-wajahat
 Cohort 9 — MERN (NodeJS+ReactJS) assignment for Wajahat Nazir
 
-
-
-=======
->>>>>>> develop
 # Noto
 
 > **Where thoughts take shape.**
@@ -775,7 +770,7 @@ Do not commit secrets or database credentials to the repository.
 ## Author
 
 **Wajahat Nazir**
-<<<<<<< HEAD
+
 
 Software Engineering student and developer building Noto as a full-stack
 application focused on clean architecture, practical development
